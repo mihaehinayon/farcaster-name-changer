@@ -1,0 +1,34 @@
+{
+  "name": "farcaster-name-changer",
+  "version": "1.0.0",
+  "description": "Complete toolkit to change Farcaster usernames programmatically",
+  "main": "complete-fname-change.js",
+  "scripts": {
+    "start": "node complete-fname-change.js",
+    "derive-key": "node derive-key.js",
+    "change-name": "node complete-fname-change.js",
+    "publish-only": "node publish-username.js"
+  },
+  "keywords": [
+    "farcaster",
+    "username",
+    "fname",
+    "web3",
+    "decentralized",
+    "social"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mihaehinayon/farcaster-name-changer.git"
+  },
+  "dependencies": {
+    "@farcaster/hub-nodejs": "^0.11.24",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.8.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
